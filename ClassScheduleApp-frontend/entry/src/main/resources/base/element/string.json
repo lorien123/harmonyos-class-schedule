@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "课刻"
+    },
+    {
+      "name": "permission_internet_reason",
+      "value": "用于获取课程数据和同步课表信息"
+    },
+    {
+      "name": "permission_notification_reason",
+      "value": "用于发送上课提醒通知和显示实况窗"
+    }
+  ]
+}
